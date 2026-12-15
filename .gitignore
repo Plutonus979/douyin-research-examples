@@ -1,0 +1,5 @@
+.env
+.env.*
+__pycache__/
+/WORKTREE_DIFF.md
+/RUN_DIFF.md

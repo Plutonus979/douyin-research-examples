@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "douyin-research": {
+      "url": "https://mcp.apify.com?tools=get-actor-run,get-dataset-items,get-key-value-store-record"
+    }
+  }
+}

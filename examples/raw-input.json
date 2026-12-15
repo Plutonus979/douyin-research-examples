@@ -1,0 +1,13 @@
+{
+  "keywords": [
+    "防晒"
+  ],
+  "max_results": 10,
+  "enrich_creators": false,
+  "enrich_creator_mixes": false,
+  "creator_research": false,
+  "content_research": false,
+  "research_report": false,
+  "download_covers": false,
+  "download_slideshow_images": false
+}
